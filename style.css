@@ -270,3 +270,5 @@ legend { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600;
 .admin-table th, .admin-table td { padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--color-divider); text-align: left; vertical-align: top; min-width: 110px; }
 .admin-table th { background: var(--color-surface-alt); text-transform: capitalize; position: sticky; top: 0; }
 .admin-empty { padding: var(--space-8) !important; color: var(--color-text-muted); }
+
+.nw { white-space: nowrap; }
