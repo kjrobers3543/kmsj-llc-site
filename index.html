@@ -7,13 +7,13 @@
 <meta name="description" content="KMSJ LLC, Carmel, Indiana: we buy houses as-is, rent homes, and offer a path to ownership across Indianapolis, Hamilton, Hendricks, Johnson, Madison, Anderson, Muncie and Kokomo.">
 <meta property="og:title" content="KMSJ LLC | We Buy Houses in Central Indiana">
 <meta property="og:description" content="As-is, cash or terms, close on your timeline. Based in Carmel, Indiana.">
-<meta property="og:image" content="./assets/hero.jpg">
-<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-<link href="https://api.fontshare.com/v2/css?f[]=gambetta@500,600&display=swap" rel="stylesheet">
-<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+<meta property="og:image" content="https://kmsjllc.com/assets/hero-original.jpg">
+<link rel="canonical" href="https://kmsjllc.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./base.css">
 <link rel="stylesheet" href="./style.css">
-<script>window.__API_BASE__ = '__PORT_8000__';</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"KMSJ LLC","address":{"@type":"PostalAddress","addressLocality":"Carmel","addressRegion":"IN","addressCountry":"US"},"areaServed":["Marion County, IN","Hamilton County, IN","Hendricks County, IN","Johnson County, IN","Madison County, IN","Anderson, IN","Muncie, IN","Kokomo, IN"]}
 </script>
@@ -29,9 +29,7 @@
 
 <header class="header" id="top">
   <div class="container header-inner">
-    <a href="#top" class="wordmark" aria-label="KMSJ LLC home">
-      <span class="wm-main">KMSJ</span><span class="wm-sub">LLC</span>
-    </a>
+    <a href="#top" class="wordmark" aria-label="KMSJ LLC home">KMSJ LLC</a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -43,7 +41,7 @@
       <a href="#about">About</a>
             <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
-      <a href="#offer" class="btn btn-gold btn-sm">Get an offer</a>
+      <a href="#offer" class="btn btn-accent btn-sm">Get an offer</a>
     </nav>
   </div>
 </header>
@@ -51,11 +49,12 @@
 <main id="main">
 <!-- HERO -->
 <section class="hero" aria-labelledby="hero-title">
-  <img class="hero-img" src="./assets/hero.jpg" alt="An older frame house with a front porch on a tree-lined Indianapolis street in autumn" width="1672" height="941" fetchpriority="high">
+  <img class="hero-img" src="./assets/hero-original.jpg" alt="Construction crew working with scaffolding and materials on a job site" width="1080" height="1440" fetchpriority="high">
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="container hero-inner">
     <p class="eyebrow">KMSJ LLC &middot; Carmel, Indiana</p>
-    <h1 id="hero-title">Central Indiana real estate: sell a house, rent a home, and work toward owning one.</h1>
+    <h1 id="hero-title">Building Dreams, One Brick at a Time</h1>
+    <p class="hero-sub">Central Indiana real estate: sell a house, rent a home, and work toward owning one.</p>
     <p class="hero-lede">A small, locally owned company buying houses from homeowners, renting homes to tenants, and building a path from renting to owning.</p>
     <div class="paths">
       <a class="path" href="#sell"><span class="path-k">Selling?</span><span class="path-t">We buy houses as-is</span></a>
@@ -94,7 +93,7 @@
       <li class="step">
         <span class="step-num">1</span>
         <h3>Tell us about the house</h3>
-        <p>Fill out the short form or call <span class="ph">[PHONE]</span>. Share the address, condition and when you&rsquo;d like to move. There&rsquo;s no cost and no obligation.</p>
+        <p>Fill out the short form or email <a href="mailto:kimberly@kmsjllc.com">kimberly@kmsjllc.com</a>. Share the address, condition and when you&rsquo;d like to move. There&rsquo;s no cost and no obligation.</p>
       </li>
       <li class="step">
         <span class="step-num">2</span>
@@ -141,11 +140,11 @@
         <p><strong>This solicitation is not from a licensed real estate professional.</strong> It is from KMSJ LLC (Kimberly Roberson, owner), Carmel, Indiana.</p>
         <p>KMSJ LLC may assign its purchase contract to another buyer. We market our contract interest, not your property. Before you sign any agreement, we will tell you in writing the legal name of the expected buyer. If anything in this disclosure changes, we will tell you before you sign.</p>
       </div>
-      <p class="phone-line">Prefer to talk? Call or text <span class="ph">[PHONE]</span> or email <span class="ph">[EMAIL]</span>.</p>
+      <p class="phone-line">Prefer email? Write to <a href="mailto:kimberly@kmsjllc.com">kimberly@kmsjllc.com</a>.</p>
     </div>
 
     <form class="form card" id="seller-form" novalidate>
-      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
       <div class="form-disclosure" role="note"><strong>This solicitation is not from a licensed real estate professional.</strong></div>
       <div class="grid-2">
         <label class="field"><span>Full name <em>*</em></span><input name="name" autocomplete="name" required></label>
@@ -199,7 +198,7 @@
         <input type="checkbox" name="consent" id="seller-consent">
         <span id="seller-consent-text">By checking this box, I agree that KMSJ LLC may contact me about my property at the phone number and email I provided, including by calls and text messages, which may be sent using automated technology or prerecorded messages. Consent is not a condition of selling or of receiving an offer. Message and data rates may apply; message frequency varies. Reply STOP to opt out of texts at any time, or HELP for help.</span>
       </label>
-      <p class="consent-note">Not checking the box is fine. We can still reply to you by email, or you can call us at <span class="ph">[PHONE]</span>.</p>
+      <p class="consent-note">Not checking the box is fine. We can still reply to you by email, or you can write to us at <a href="mailto:kimberly@kmsjllc.com">kimberly@kmsjllc.com</a>.</p>
 
       <button type="submit" class="btn btn-navy btn-block">Request my offer</button>
       <p class="form-status" role="status" aria-live="polite"></p>
@@ -234,7 +233,7 @@
       </div>
 
       <form class="form card" id="rental-form" novalidate>
-        <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
         <div class="grid-2">
           <label class="field"><span>Full name <em>*</em></span><input name="name" autocomplete="name" required></label>
           <label class="field"><span>Phone <em>*</em></span><input name="phone" type="tel" autocomplete="tel" required></label>
@@ -261,7 +260,7 @@
           </label>
           <label class="field"><span>Number of occupants</span><input name="household_size" type="number" min="1" max="20" inputmode="numeric"></label>
         </div>
-        <label class="field field-check"><input type="checkbox" name="rto_interest" value="yes"><span>I&rsquo;m interested in a path-to-ownership (rent-to-own) option if one is offered.</span></label>
+        <label class="field field-check"><input type="checkbox" name="rto_interest" value="yes" data-label="Interested in rent-to-own"><span>I&rsquo;m interested in a path-to-ownership (rent-to-own) option if one is offered.</span></label>
         <label class="field"><span>Anything else? (e.g., accessibility needs, pets, parking)</span><textarea name="notes" rows="2"></textarea></label>
         <label class="consent">
           <input type="checkbox" name="consent" id="rental-consent">
@@ -315,7 +314,7 @@
     </div>
 
     <form class="form card" id="buyer-form" novalidate>
-      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
 
       <fieldset>
         <legend>Contact</legend>
@@ -415,7 +414,7 @@
         <span id="buyer-consent-text">Yes, KMSJ LLC may text, call and email me about available contract assignments that match my criteria, at the number and email above. Messages may be sent using automated technology. Consent is not a condition of joining the list. Message and data rates may apply; frequency varies. Reply STOP to opt out at any time.</span>
       </label>
 
-      <button type="submit" class="btn btn-gold btn-block">Join the buyers list</button>
+      <button type="submit" class="btn btn-accent btn-block">Join the buyers list</button>
       <p class="form-status" role="status" aria-live="polite"></p>
     </form>
   </div>
@@ -511,15 +510,14 @@
       <p class="kicker">Contact</p>
       <h2 id="contact-title">Talk to Kimberly</h2>
       <dl class="contact-list">
-        <div><dt>Phone / text</dt><dd><span class="ph">[PHONE]</span></dd></div>
-        <div><dt>Email</dt><dd><span class="ph">[EMAIL]</span></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:kimberly@kmsjllc.com">kimberly@kmsjllc.com</a></dd></div>
         <div><dt>Based in</dt><dd>Carmel, Indiana</dd></div>
         <div><dt>Serving</dt><dd>Marion, Hamilton, Hendricks, Johnson and Madison counties, plus Anderson, Muncie and Kokomo</dd></div>
       </dl>
-      <p class="muted small">We return calls and texts 9 a.m.&ndash;8 p.m. Eastern. To stop all contact from us, reply STOP or tell us, and we will add you to our do-not-contact list.</p>
+      <p class="muted small">The fastest way to reach us is the form or email. We usually reply within one business day. If you&rsquo;ve given us your number, we only call or text between 9 a.m. and 8 p.m. Eastern. To stop all contact, reply STOP or tell us, and we will add you to our do-not-contact list.</p>
     </div>
     <form class="form card" id="contact-form" novalidate>
-      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
       <label class="field"><span>Name <em>*</em></span><input name="name" autocomplete="name" required></label>
       <div class="grid-2">
         <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email"></label>
@@ -533,42 +531,17 @@
 </section>
 </main>
 
-<!-- ADMIN (hash #admin) -->
-<section class="admin" id="admin-view" hidden aria-labelledby="admin-title">
-  <div class="container">
-    <div class="admin-head">
-      <h2 id="admin-title">Submissions</h2>
-      <a href="#top" class="btn btn-ghost-dark btn-sm" id="admin-close">Back to site</a>
-    </div>
-    <form id="admin-login" class="admin-login">
-      <label class="field"><span>Admin key</span><input name="key" type="password" autocomplete="current-password" required></label>
-      <button class="btn btn-navy" type="submit">View submissions</button>
-      <p class="form-status" role="status" aria-live="polite"></p>
-    </form>
-    <div id="admin-data" hidden>
-      <div class="admin-tabs" role="tablist">
-        <button role="tab" data-kind="sellers" aria-selected="true">Seller leads <span data-count="sellers"></span></button>
-        <button role="tab" data-kind="rentals" aria-selected="false">Rental interest <span data-count="rentals"></span></button>
-        <button role="tab" data-kind="buyers" aria-selected="false">Buyers <span data-count="buyers"></span></button>
-        <button role="tab" data-kind="messages" aria-selected="false">Messages <span data-count="messages"></span></button>
-        <button class="btn btn-gold btn-sm" id="admin-csv" type="button">Download CSV</button>
-      </div>
-      <div class="admin-table-wrap"><table class="admin-table" id="admin-table"></table></div>
-    </div>
-  </div>
-</section>
-
 <footer class="footer">
   <div class="container footer-inner">
     <div>
       <p class="footer-brand">KMSJ LLC</p>
-      <p>Carmel, Indiana &middot; <span class="ph ph-dark">[PHONE]</span> &middot; <span class="ph ph-dark">[EMAIL]</span></p>
+      <p>Carmel, Indiana &middot; <a href="mailto:kimberly@kmsjllc.com">kimberly@kmsjllc.com</a></p>
     </div>
     <div class="footer-legal">
       <p><strong>This solicitation is not from a licensed real estate professional.</strong> Solicitor: KMSJ LLC (Kimberly Roberson). KMSJ LLC may assign its purchase contract to another buyer and markets contract interests, not properties. The expected buyer&rsquo;s legal name will be disclosed in writing before any contract is signed.</p>
       <p><strong>KMSJ LLC is not a licensed real estate broker. Not legal or tax advice.</strong></p>
       <p class="eho-foot"><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4L4 20h6v22h28V20h6z" fill="none" stroke="currentColor" stroke-width="3"/><rect x="16" y="24" width="16" height="3.5" fill="currentColor"/><rect x="16" y="31" width="16" height="3.5" fill="currentColor"/></svg> Equal Housing Opportunity. Rent-to-own terms vary, are not guaranteed, and are not offered on every home.</p>
-      <p class="small">&copy; <span id="yr">2026</span> KMSJ LLC. <a href="#admin" class="admin-link">Owner login</a></p>
+      <p class="small">&copy; <span id="yr">2026</span> KMSJ LLC.</p>
     </div>
   </div>
 </footer>
