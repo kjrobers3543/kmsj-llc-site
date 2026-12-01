@@ -279,3 +279,9 @@ legend { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600;
 
 html { scroll-padding-top: 80px; }
 @media (min-width: 1080px) { html { scroll-padding-top: 130px; } }
+
+.social { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 0; padding: 0; }
+.social li[hidden] { display: none; }
+.social a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; border: 1px solid currentColor; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+.social a:hover, .social a:focus-visible { opacity: 0.85; }
+.social:not(:has(li:not([hidden]))) { display: none; }
