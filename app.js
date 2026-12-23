@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  var ENDPOINT = 'https://formsubmit.co/ajax/kimberly@kmsjllc.com';
+  var ENDPOINT = 'https://formsubmit.co/ajax/12b56618d368617a97b376aa16d62f4f';
   var FALLBACK = 'Sorry, something went wrong and your information was not sent. Please try again, or email us at <a href="mailto:kimberly@kmsjllc.com">kimberly@kmsjllc.com</a>.';
 
   var yr = document.getElementById('yr');
