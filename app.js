@@ -1,6 +1,8 @@
 (function () {
   'use strict';
-  var ENDPOINT = 'https://formsubmit.co/ajax/12b56618d368617a97b376aa16d62f4f';
+  var ENDPOINT = 'https://api.web3forms.com/submit';
+  // Public Web3Forms key: routes submissions to the KMSJ inbox, safe in page code
+  var ACCESS_KEY = '43c24e72-295b-46a1-a4c0-a13765a91b98';
   var FALLBACK = 'Sorry, something went wrong and your information was not sent. Please try again, or email us at <a href="mailto:kimberly@kmsjllc.com">kimberly@kmsjllc.com</a>.';
 
   var yr = document.getElementById('yr');
@@ -68,7 +70,7 @@
     return !firstBad;
   }
 
-  // Build the FormSubmit payload with readable keys
+  // Build the Web3Forms payload with readable keys
   function payload(form, data, subject, extras) {
     var out = {};
     Array.prototype.forEach.call(form.elements, function (el) {
@@ -84,11 +86,10 @@
       out[key] = (data[g.dataset.group] || []).join(', ');
     });
     Object.keys(extras || {}).forEach(function (k) { out[k] = extras[k]; });
-    out._subject = subject;
-    out._template = 'table';
-    out._captcha = 'false';
-    out._honey = data._honey || '';
-    if (data.email) out._replyto = data.email;
+    out.access_key = ACCESS_KEY;
+    out.subject = subject;
+    out.from_name = 'KMSJ Website';
+    if (data.email) out.replyto = data.email;
     return out;
   }
 
